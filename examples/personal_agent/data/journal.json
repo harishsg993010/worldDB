@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "date": "2024-02-01",
+      "session": "2024-02-01",
+      "facts": [
+        {"text": "Started working with Sarah on the Atlas project.", "subject": "Sarah"},
+        {"text": "Atlas project status: kickoff, scope is a 3-month build.", "subject": "Atlas"},
+        {"text": "Sarah is our engineering lead.", "subject": "Sarah"}
+      ]
+    },
+    {
+      "date": "2024-03-01",
+      "session": "2024-03-01",
+      "facts": [
+        {"text": "Atlas project status: on track, halfway through build.", "subject": "Atlas"},
+        {"text": "The engineering lead recommended switching from Postgres to SQLite for v1.", "subject": "Sarah"},
+        {"text": "Decided to go with Postgres after all.", "subject": "Atlas"}
+      ]
+    },
+    {
+      "date": "2024-04-05",
+      "session": "2024-04-05",
+      "facts": [
+        {"text": "Atlas project status: blocked on compliance review.", "subject": "Atlas"},
+        {"text": "Sarah suggested we migrate to SQLite after talking to legal.", "subject": "Sarah"},
+        {"text": "Rebooting the DB choice — SQLite is now the plan.", "subject": "Atlas"}
+      ]
+    },
+    {
+      "date": "2024-05-10",
+      "session": "2024-05-10",
+      "facts": [
+        {"text": "Atlas project status: shipped v1.", "subject": "Atlas"},
+        {"text": "Shipped with SQLite after the compliance review.", "subject": "Atlas"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[package]
+name = "vgw-engine"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "vgw_engine"
+path = "src/lib.rs"
+
+[dependencies]
+blake3.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+time.workspace = true
+strsim.workspace = true
+hnsw_rs.workspace = true
+parking_lot.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

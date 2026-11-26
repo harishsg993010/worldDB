@@ -1,0 +1,30 @@
+[package]
+name = "vgw-mcp"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "vgw-mcp"
+path = "src/main.rs"
+
+[dependencies]
+vgw-engine = { path = "../engine" }
+rmcp = { version = "1.5", features = [
+    "server",
+    "macros",
+    "schemars",
+    "transport-io",
+    "transport-streamable-http-server",
+] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "io-std", "sync", "signal", "net"] }
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+schemars = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+parking_lot.workspace = true
+axum = "0.7"
+tower = "0.5"
+rusqlite.workspace = true
